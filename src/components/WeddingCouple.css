@@ -1,0 +1,255 @@
+.couple-section {
+  position: relative;
+  padding: clamp(4rem, 8vw, 7rem) 0;
+  background-color: var(--cream);
+  color: var(--text-dark);
+}
+
+.couple-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 2.75rem);
+}
+
+.couple-card {
+  position: relative;
+  background: linear-gradient(165deg, #ffffff 0%, #fbf3e2 100%);
+  border: 1.5px solid var(--border-gold);
+  border-radius: var(--radius-card);
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(74, 9, 24, 0.1);
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.couple-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 26px 60px rgba(74, 9, 24, 0.16), var(--shadow-gold);
+}
+
+.couple-card__frame {
+  position: relative;
+  width: clamp(200px, 23vw, 290px);
+  aspect-ratio: 3 / 4;
+  margin: 0.5rem auto 1.4rem;
+  border-radius: 150px 150px 24px 24px;
+  overflow: hidden;
+  border: 3px solid var(--gold-antique);
+  box-shadow: 0 14px 34px rgba(44, 19, 12, 0.2);
+  background: #2b0710;
+}
+
+.couple-card__frame-ring {
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(255, 244, 196, 0.65);
+  border-radius: 144px 144px 18px 18px;
+  pointer-events: none;
+}
+
+.couple-card__photo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Precision mathematical framing of Bride (right side) & Groom (left side) preserving 2:3 natural ratio */
+.couple-card__photo--bride {
+  width: 195%;
+  max-width: none;
+  left: -82.6%;
+  top: -18.5%;
+}
+
+.couple-card__photo--groom {
+  width: 185%;
+  max-width: none;
+  left: -27.7%;
+  top: -7.5%;
+}
+
+.couple-card__info {
+  position: relative;
+  z-index: 2;
+}
+
+.couple-card__badge {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--maroon-royal);
+  background: rgba(200, 155, 60, 0.18);
+  border: 1px solid rgba(200, 155, 60, 0.4);
+  border-radius: 999px;
+  padding: 0.3rem 0.9rem;
+  margin-bottom: 0.65rem;
+}
+
+.couple-card__name {
+  font-family: var(--font-display);
+  font-size: clamp(1.32rem, 2.15vw, 1.9rem);
+  font-weight: 700;
+  color: var(--maroon-royal);
+  margin: 0 0 0.4rem;
+  line-height: 1.25;
+}
+
+.couple-card__degree {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.02rem, 1.35vw, 1.22rem);
+  font-weight: 600;
+  color: var(--gold-antique);
+  margin: 0 0 0.55rem;
+}
+
+.couple-card__blessings {
+  font-family: var(--font-serif);
+  font-size: clamp(0.95rem, 1.2vw, 1.12rem);
+  font-style: italic;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Center Divider & "&" Emblem */
+.couple-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+.couple-center__vine {
+  width: 2px;
+  height: 76px;
+  background: linear-gradient(180deg, transparent, var(--gold-antique), transparent);
+}
+
+.couple-center__emblem {
+  width: clamp(64px, 6vw, 84px);
+  height: clamp(64px, 6vw, 84px);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #5c0d20, #2c040e);
+  border: 2px solid var(--gold-bright);
+  box-shadow: 0 10px 28px rgba(74, 9, 24, 0.25), 0 0 24px rgba(200, 155, 60, 0.4);
+}
+
+.couple-center__amp {
+  font-family: var(--font-script);
+  font-size: clamp(2.1rem, 3.2vw, 2.9rem);
+  color: var(--gold-bright);
+  line-height: 1;
+}
+
+.couple-center__mobile-divider {
+  display: none;
+  width: 100%;
+}
+
+/* Full Uncropped Memories Strip */
+.couple-memories {
+  margin-top: clamp(3rem, 6vw, 4.75rem);
+}
+
+.couple-memories__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 1.8vw, 1.5rem);
+  font-weight: 600;
+  color: var(--maroon-royal);
+  letter-spacing: 0.06em;
+  margin-bottom: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.couple-memories__header svg {
+  color: var(--gold-antique);
+}
+
+.couple-memories__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.memory-frame {
+  margin: 0;
+  padding: clamp(0.75rem, 1.5vw, 1.1rem);
+  background: var(--ivory);
+  border: 1.5px solid var(--border-gold);
+  border-radius: 20px;
+  box-shadow: 0 16px 38px rgba(44, 19, 12, 0.1);
+}
+
+.memory-frame__img-wrap {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(160deg, #350612, #1b0309);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.memory-frame__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.memory-frame__img--contain {
+  object-fit: contain;
+}
+
+.memory-frame__caption {
+  text-align: center;
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 1.3vw, 1.18rem);
+  font-weight: 600;
+  color: var(--maroon-royal);
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .couple-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .couple-center__vine,
+  .couple-center__emblem {
+    display: none;
+  }
+
+  .couple-center__mobile-divider {
+    display: block;
+  }
+}
+
+@media (max-width: 640px) {
+  .couple-memories__grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+}

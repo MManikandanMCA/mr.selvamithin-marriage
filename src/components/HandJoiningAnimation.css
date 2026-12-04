@@ -1,0 +1,272 @@
+.hand-scroll-section {
+  position: relative;
+  height: 235vh;
+  width: 100%;
+  background: radial-gradient(circle at 50% 45%, #4a0918 0%, #24040c 72%, #180208 100%);
+  color: var(--ivory);
+}
+
+.hand-scroll-sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: clamp(0.75rem, 2vh, 1.5rem) 0;
+}
+
+.hand-scroll-mandala {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.hand-scroll-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.hand-scroll-header {
+  text-align: center;
+  margin-bottom: clamp(0.75rem, 2vh, 1.5rem);
+}
+
+.hand-stage {
+  position: relative;
+  width: min(860px, 94vw);
+  padding: clamp(1rem, 2.8vw, 2.2rem);
+  border-radius: var(--radius-card);
+  background: linear-gradient(155deg, rgba(66, 10, 24, 0.78), rgba(24, 3, 9, 0.92));
+  border: 1.5px solid rgba(242, 210, 122, 0.35);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55), inset 0 0 40px rgba(242, 210, 122, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hand-stage__union-glow {
+  position: absolute;
+  top: 44%;
+  left: 50%;
+  width: clamp(220px, 44vw, 460px);
+  height: clamp(220px, 44vw, 460px);
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 242, 184, 0.45) 0%,
+    rgba(235, 190, 82, 0.22) 42%,
+    transparent 74%
+  );
+  filter: blur(18px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hand-stage__particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.hand-particle {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.hand-particle--spark {
+  border-radius: 50%;
+  background: radial-gradient(circle, #fffbe2 0%, #f2c95d 60%, transparent 100%);
+  box-shadow: 0 0 14px rgba(255, 234, 150, 0.95);
+  animation: sparkPulse 2.4s ease-in-out infinite;
+}
+
+.hand-particle--petal {
+  border-radius: 75% 15% 75% 15%;
+  background: linear-gradient(135deg, #ffd46b, #d86a7b);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  animation: petalHover 3.4s ease-in-out infinite;
+}
+
+@keyframes sparkPulse {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) scale(0.8);
+    opacity: 0.65;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.35);
+    opacity: 1;
+  }
+}
+
+@keyframes petalHover {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  50% {
+    transform: translate(-50%, -65%) rotate(22deg);
+  }
+}
+
+/* 3:2 Photo Stage preserving exact 678x452 natural aspect ratio across all viewports */
+.hand-canvas {
+  position: relative;
+  width: min(678px, 84vw, calc(46svh * 1.5));
+  aspect-ratio: 3 / 2;
+  border-radius: clamp(12px, 1.5vw, 20px);
+  overflow: hidden;
+  border: 1px solid rgba(242, 210, 122, 0.4);
+  background: radial-gradient(circle at center, rgba(50, 22, 16, 0.92), rgba(20, 4, 8, 0.98));
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.5);
+  z-index: 2;
+}
+
+.hand-bridge-spark {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+  color: #fff2bc;
+  filter: drop-shadow(0 0 14px rgba(242, 210, 122, 0.95));
+  pointer-events: none;
+}
+
+.hand-layer {
+  position: absolute;
+  inset: 0;
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+
+.hand-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Soft organic radial masks isolating Groom's left hand and Bride's right hand */
+.hand-img--groom {
+  -webkit-mask-image: radial-gradient(ellipse 56% 52% at 24% 66%, #000 56%, transparent 94%);
+  mask-image: radial-gradient(ellipse 56% 52% at 24% 66%, #000 56%, transparent 94%);
+}
+
+.hand-img--bride {
+  -webkit-mask-image: radial-gradient(ellipse 54% 48% at 76% 56%, #000 54%, transparent 92%);
+  mask-image: radial-gradient(ellipse 54% 48% at 76% 56%, #000 54%, transparent 92%);
+}
+
+.hand-union-heart {
+  position: absolute;
+  top: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(58, 7, 20, 0.72);
+  border: 1px solid rgba(242, 210, 122, 0.6);
+  box-shadow: 0 0 26px rgba(242, 210, 122, 0.65);
+  pointer-events: none;
+}
+
+/* Footer text inside stage */
+.hand-stage__footer {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  text-align: center;
+  margin-top: clamp(0.85rem, 2vh, 1.35rem);
+  min-height: clamp(68px, 9vh, 92px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hand-stage__hint {
+  position: absolute;
+  top: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(0.95rem, 1.5vw, 1.2rem);
+  color: var(--gold-pale);
+  letter-spacing: 0.06em;
+  margin: 0;
+}
+
+.hand-stage__message-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hand-stage__message {
+  font-family: var(--font-script);
+  font-size: clamp(1.8rem, 4.2vw, 3.2rem);
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.15;
+  filter: drop-shadow(0 2px 14px rgba(0, 0, 0, 0.7));
+}
+
+.hand-stage__subnote {
+  font-family: var(--font-serif);
+  font-size: clamp(0.88rem, 1.25vw, 1.08rem);
+  color: rgba(255, 245, 222, 0.84);
+  margin: 0.2rem 0 0.6rem;
+}
+
+.hand-progress-track {
+  width: min(260px, 60%);
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(242, 210, 122, 0.18);
+  overflow: hidden;
+  margin-top: 0.35rem;
+}
+
+.hand-progress-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #c89b3c, #fff1b8, #e3b64f);
+  transform-origin: left center;
+}
+
+@media (min-width: 1920px) {
+  .hand-stage {
+    width: min(1040px, 76vw);
+  }
+  .hand-canvas {
+    width: min(820px, 70vw, calc(52svh * 1.5));
+  }
+}
+
+@media (max-width: 520px) {
+  .hand-canvas {
+    width: min(100%, calc(42svh * 1.5));
+  }
+  .hand-union-heart {
+    width: 38px;
+    height: 38px;
+  }
+}

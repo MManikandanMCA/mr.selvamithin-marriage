@@ -1,0 +1,185 @@
+:root {
+  /* Royal Indian Wedding Palette */
+  --maroon-deep: #24040c;
+  --maroon-royal: #4a0918;
+  --maroon-rich: #6b1124;
+  --brown-deep: #1e0b06;
+  --gold-antique: #c89b3c;
+  --gold-bright: #f2d27a;
+  --gold-soft: #e6c678;
+  --gold-pale: #faecc3;
+  --cream: #fcf6ea;
+  --ivory: #fffdf8;
+  --text-dark: #2c130c;
+  --text-muted: #69493e;
+  --border-gold: rgba(212, 175, 55, 0.38);
+
+  /* Typography */
+  --font-display: 'Cinzel Decorative', 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Great Vibes', cursive;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: min(1320px, 92vw);
+  --radius-card: clamp(18px, 2vw, 28px);
+  --shadow-royal: 0 24px 60px rgba(24, 3, 9, 0.35);
+  --shadow-gold: 0 0 38px rgba(235, 193, 91, 0.32);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--maroon-deep);
+  color: var(--text-dark);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Main page wrapper uses clip so sticky scroll choreography stays functional */
+.invitation-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
+  background: linear-gradient(180deg, var(--maroon-deep) 0%, var(--cream) 22%, var(--ivory) 55%, var(--cream) 82%, var(--maroon-deep) 100%);
+}
+
+/* Shared Gold Shimmer Text */
+.gold-gradient-text {
+  background: linear-gradient(
+    120deg,
+    #d4a644 0%,
+    #fff1b8 28%,
+    #e5bc5b 52%,
+    #fff6d1 75%,
+    #c6932e 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 7s linear infinite;
+}
+
+@keyframes goldShimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* Section Container */
+.section-shell {
+  width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: clamp(0.75rem, 2vw, 2rem);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: clamp(2rem, 4.5vw, 3.75rem);
+}
+
+.section-eyebrow {
+  font-family: var(--font-script);
+  font-size: clamp(1.75rem, 3.4vw, 2.8rem);
+  color: var(--gold-antique);
+  margin: 0 0 0.25rem;
+  line-height: 1.15;
+}
+
+.section-eyebrow--light {
+  color: var(--gold-bright);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 3.2vw, 2.9rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--maroon-royal);
+  margin: 0;
+  line-height: 1.25;
+}
+
+.section-title--light {
+  color: var(--ivory);
+}
+
+.section-subtitle {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 1.5vw, 1.35rem);
+  color: var(--text-muted);
+  max-width: 650px;
+  margin: 0.75rem auto 0;
+}
+
+.section-subtitle--light {
+  color: rgba(255, 248, 232, 0.85);
+}
+
+/* Traditional Indian Kolam / Mandala subtle pattern overlay */
+.indian-mandala-bg {
+  background-image: radial-gradient(circle at center, rgba(200, 155, 60, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Responsive Large TV Scaling (1920px & 4K) */
+@media (min-width: 1920px) {
+  :root {
+    --container-max: min(1620px, 84vw);
+  }
+  html {
+    font-size: 18px;
+  }
+}
+
+@media (min-width: 2560px) {
+  :root {
+    --container-max: min(1920px, 78vw);
+  }
+  html {
+    font-size: 21px;
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
