@@ -1,12 +1,14 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// Use relative base so GitHub Pages (/mr.selvamithin-marriage/) and custom domains both resolve assets cleanly.
+// Source entry lives in src/index.html so root index.html + assets/ on main can serve GitHub Pages directly.
 export default defineConfig({
+  root: 'src',
   plugins: [react()],
   base: './',
   build: {
-    outDir: 'dist',
+    outDir: '../dist',
+    emptyOutDir: true,
     assetsInlineLimit: 0,
   },
 });
