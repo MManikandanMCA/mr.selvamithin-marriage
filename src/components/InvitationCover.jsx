@@ -140,3 +140,4 @@ export default function InvitationCover({ onOpen }) {
     </motion.div>
   );
 }
+

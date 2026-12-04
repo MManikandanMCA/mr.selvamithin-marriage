@@ -30,11 +30,29 @@ export default function WeddingFooter() {
         <div className="wedding-footer__dev-card">
           <p className="wedding-footer__copyright">{WEDDING_DETAILS.developer.copyright}</p>
 
-          <p className="wedding-footer__developed-by">
-            Developed with <span aria-label="love">❤️</span> by
-          </p>
-          <p className="wedding-footer__dev-name">{WEDDING_DETAILS.developer.name}</p>
-          <p className="wedding-footer__dev-role">{WEDDING_DETAILS.developer.role}</p>
+          <div className="wedding-footer__dev-profile">
+            <a
+              href={WEDDING_DETAILS.developer.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="wedding-footer__avatar-frame"
+              aria-label={`View ${WEDDING_DETAILS.developer.name} on Instagram`}
+            >
+              <img
+                src={WEDDING_DETAILS.developer.photo}
+                alt={WEDDING_DETAILS.developer.name}
+                className="wedding-footer__avatar-img"
+              />
+            </a>
+
+            <div className="wedding-footer__dev-meta">
+              <p className="wedding-footer__developed-by">
+                Developed with <span aria-label="love">❤️</span> by
+              </p>
+              <p className="wedding-footer__dev-name">{WEDDING_DETAILS.developer.name}</p>
+              <p className="wedding-footer__dev-role">{WEDDING_DETAILS.developer.role}</p>
+            </div>
+          </div>
 
           <div className="wedding-footer__links">
             <a

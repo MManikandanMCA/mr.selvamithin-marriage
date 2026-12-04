@@ -2,6 +2,7 @@ import heroBg from '../assets/wedding-hero-bg.jpg';
 import coupleEngagement from '../assets/couple-engagement.jpg';
 import coupleTemple from '../assets/couple-temple.jpg';
 import weddingHands from '../assets/wedding-hands.jpg';
+import developerPhoto from '../assets/developer-photo.jpg';
 
 export const WEDDING_DETAILS = {
   eyebrow: 'Together with our families',
@@ -50,6 +51,7 @@ We look forward to celebrating this special occasion with you!`,
     email: 'mmanikandanmca2023@gmail.com',
     phone: '6385501361',
     instagramUrl: 'https://www.instagram.com/its.manikandan_/',
+    photo: developerPhoto,
   },
   images: {
     heroBg,
