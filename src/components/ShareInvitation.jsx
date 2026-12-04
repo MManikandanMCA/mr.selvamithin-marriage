@@ -25,7 +25,7 @@ export default function ShareInvitation() {
     if (isTouchOrMobile && typeof navigator !== 'undefined' && navigator.share) {
       try {
         await navigator.share({
-          title: 'Wedding Invitation — M. SelvaMithin Kumar & M. Nadhini',
+          title: 'Wedding Invitation — M. SelvaMithin Kumar & M. Nandhini',
           text: WEDDING_DETAILS.shareText,
           url: shareUrl,
         });
@@ -44,7 +44,7 @@ export default function ShareInvitation() {
     if (typeof navigator !== 'undefined' && navigator.share) {
       try {
         await navigator.share({
-          title: 'Wedding Invitation — M. SelvaMithin Kumar & M. Nadhini',
+          title: 'Wedding Invitation — M. SelvaMithin Kumar & M. Nandhini',
           text: WEDDING_DETAILS.shareText,
           url: shareUrl,
         });

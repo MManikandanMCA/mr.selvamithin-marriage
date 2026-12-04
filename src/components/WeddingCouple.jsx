@@ -40,7 +40,7 @@ export default function WeddingCouple() {
             <div className="couple-card__frame">
               <img
                 src={WEDDING_DETAILS.images.coupleEngagement}
-                alt="M. Nadhini — The Bride"
+                alt="M. Nandhini — The Bride"
                 className="couple-card__photo couple-card__photo--bride"
               />
               <div className="couple-card__frame-ring" aria-hidden="true" />
@@ -144,7 +144,7 @@ export default function WeddingCouple() {
               <div className="memory-frame__img-wrap">
                 <img
                   src={WEDDING_DETAILS.images.coupleEngagement}
-                  alt="M. SelvaMithin Kumar and M. Nadhini engagement celebration"
+                  alt="M. SelvaMithin Kumar and M. Nandhini engagement celebration"
                   className="memory-frame__img"
                 />
               </div>
@@ -161,7 +161,7 @@ export default function WeddingCouple() {
               <div className="memory-frame__img-wrap memory-frame__img-wrap--temple">
                 <img
                   src={WEDDING_DETAILS.images.coupleTemple}
-                  alt="M. SelvaMithin Kumar and M. Nadhini seeking divine temple blessings"
+                  alt="M. SelvaMithin Kumar and M. Nandhini seeking divine temple blessings"
                   className="memory-frame__img memory-frame__img--contain"
                 />
               </div>

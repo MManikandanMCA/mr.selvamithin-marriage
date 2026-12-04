@@ -14,7 +14,7 @@ export const WEDDING_DETAILS = {
     blessings: 'With the blessings of elders, family & loved ones',
   },
   bride: {
-    name: 'M. Nadhini',
+    name: 'M. Nandhini',
     qualification: 'M.A.',
     role: 'The Bride',
     blessings: 'With grace, warmth, and joyous anticipation',
@@ -58,7 +58,7 @@ export const WEDDING_DETAILS = {
     title: 'Wedding Celebration Melody',
   },
   shareText: `You're Invited!
-Join us to celebrate the wedding of M. SelvaMithin Kumar & M. Nadhini.
+Join us to celebrate the wedding of M. SelvaMithin Kumar & M. Nandhini.
 14 December 2026 | Monday
 MP Mahal, Sivakasi.
 We look forward to celebrating this special occasion with you!`,

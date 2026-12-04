@@ -36,7 +36,7 @@ export default function WeddingHero() {
         />
         <img
           src={WEDDING_DETAILS.images.heroBg}
-          alt="M. SelvaMithin Kumar and M. Nadhini silhouette holding wedding rings"
+          alt="M. SelvaMithin Kumar and M. Nandhini silhouette holding wedding rings"
           className="wedding-hero__bg-main"
           fetchPriority="high"
         />
