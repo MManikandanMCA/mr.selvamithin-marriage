@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { Calendar, MapPin, ChevronDown } from 'lucide-react';
+import { Calendar, Clock, MapPin, ChevronDown } from 'lucide-react';
 import { WEDDING_DETAILS } from '../data/weddingDetails';
 import { CornerFiligree, FloralDivider, MandalaRing, WeddingBell } from './TraditionalOrnaments';
 import './WeddingHero.css';
@@ -148,6 +148,10 @@ export default function WeddingHero() {
           <div className="wedding-hero__detail-pill">
             <Calendar size={18} strokeWidth={1.8} />
             <span>{WEDDING_DETAILS.dateDisplay}</span>
+          </div>
+          <div className="wedding-hero__detail-pill">
+            <Clock size={18} strokeWidth={1.8} />
+            <span>{WEDDING_DETAILS.timeDisplay}</span>
           </div>
           <div className="wedding-hero__detail-pill">
             <MapPin size={18} strokeWidth={1.8} />

@@ -85,7 +85,8 @@ export default function WeddingCountdown() {
               Until We Say &ldquo;Forever&rdquo;
             </h2>
             <p className="section-subtitle section-subtitle--light">
-              {WEDDING_DETAILS.fullDateText} &bull; {WEDDING_DETAILS.venue.shortDisplay}
+              {WEDDING_DETAILS.fullDateText} &bull; {WEDDING_DETAILS.timeDisplay} &bull;{' '}
+              {WEDDING_DETAILS.venue.shortDisplay}
             </p>
           </div>
 

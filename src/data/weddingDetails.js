@@ -20,9 +20,10 @@ export const WEDDING_DETAILS = {
     blessings: 'With grace, warmth, and joyous anticipation',
   },
   dateDisplay: '14 December 2026 | Monday',
+  timeDisplay: '9:15 AM – 10:30 AM',
   fullDateText: 'Monday, 14 December 2026',
-  // Local visitor midnight on 14 December 2026
-  targetDateArgs: [2026, 11, 14, 0, 0, 0],
+  // Local visitor Muhurtham time on 14 December 2026 (9:15 AM)
+  targetDateArgs: [2026, 11, 14, 9, 15, 0],
   venue: {
     badge: 'Wedding Ceremony',
     name: 'MP Mahal',
@@ -31,8 +32,8 @@ export const WEDDING_DETAILS = {
     fullAddress: 'MP Mahal, Sivakasi, Tamil Nadu.',
     shortDisplay: 'MP Mahal, Sivakasi',
     dateText: 'Monday, 14 December 2026',
-    timeLabel: 'Auspicious Celebration',
-    timeText: 'Family & Friends Welcome',
+    timeLabel: 'Wedding Time',
+    timeText: '9:15 AM – 10:30 AM',
     mapsUrl:
       'https://www.google.com/maps/place/MP+Mahal/@9.4489064,77.8167331,1326m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3b06cf025920f013:0xae7cf82328150957!8m2!3d9.4489064!4d77.8167331!16s%2Fg%2F11v0jqpmbg',
     embedMapUrl: 'https://maps.google.com/maps?q=9.4489064,77.8167331&t=k&z=17&output=embed',
